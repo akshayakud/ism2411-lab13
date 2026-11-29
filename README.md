@@ -1,9 +1,3 @@
-# ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
+# ism2411-lab13
 
-Name: Akshaya
-
-## How to Run
-
-Run the program using:
-
-python3 explore.py
+ISM2411 Lab 13 — First DataFrame
